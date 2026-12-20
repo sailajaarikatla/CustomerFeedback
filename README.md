@@ -54,7 +54,7 @@ Spanish comments, flags six comments for review with a due date three business d
 and topic discovery groups the airport shuttle complaints, a problem none of the 12 aspects
 covers.
 
-## Full models (as described in the paper)
+## Full models 
 
 ```bash
 pip install -r requirements-ml.txt
