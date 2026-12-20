@@ -1,0 +1,6 @@
+# One employee name per line. These become <STAFF> before analysis.
+Maria
+Kevin
+Dana
+Luis
+Tasha

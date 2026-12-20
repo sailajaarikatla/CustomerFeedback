@@ -1,0 +1,73 @@
+# Coralstone Hotels feedback analysis: settings
+# Every value here is referenced in the proposal paper.
+
+database_path: data/coralstone.db
+staff_names_file: data/staff_names.txt
+
+models:
+  # Fine-tuned XLM-RoBERTa folders created by train/train_absa.py and train/train_urgency.py.
+  # If a folder is missing, the pipeline falls back to the keyword baseline so it still runs.
+  absa_dir: models/absa
+  urgency_dir: models/urgency
+  base_model: xlm-roberta-base                    # model named in the paper (best with a GPU)
+  cpu_base_model: distilbert-base-multilingual-cased   # smaller model for laptops without a GPU (--preset cpu)
+  fasttext_lid_path: models/lid.176.ftz   # optional: https://fasttext.cc/docs/en/language-identification.html
+  whisper_size: small                      # for call recordings (faster-whisper)
+
+thresholds:
+  urgency_threshold: 0.30        # replaced by models/urgency/threshold.json after calibration
+  target_urgency_recall: 0.95    # launch requirement from the paper
+  review_confidence: 0.60        # aspect results below this go to a person
+  review_business_days: 3        # serious comments reviewed within three business days
+  retention_days: 90             # raw comment text deleted after 90 days
+
+languages: [en, es]
+
+# The 12 aspect categories. Keywords are only used by the baseline model.
+aspects:
+  cleanliness:   {en: [clean, dirty, spotless, dust, stain, filthy, hair, smell, smelled, smelly],  es: [limpio, limpia, sucio, sucia, polvo, mancha, olor]}
+  staff:         {en: [staff, <staff>, employee, reception, receptionist, manager, housekeeper, friendly, rude, helpful], es: [personal, <staff>, empleado, empleada, recepcionista, amable, grosero, grosera]}
+  wifi:          {en: [wifi, wi-fi, internet, connection, signal], es: [wifi, wi-fi, internet, conexión, señal]}
+  breakfast:     {en: [breakfast, coffee, breakfast buffet, eggs, pastries], es: [desayuno, café, huevos]}
+  noise:         {en: [noise, noisy, loud, quiet, thin walls, party], es: [ruido, ruidoso, ruidosa, tranquilo, tranquila, fiesta]}
+  room_comfort:  {en: [bed, pillow, mattress, tiny room, small room, spacious, comfortable, uncomfortable, cramped], es: [cama, almohada, colchón, habitación pequeña, espaciosa, cómoda, cómodo, incómoda, incómodo]}
+  bathroom:      {en: [bathroom, shower, toilet, towel, towels, sink, hot water], es: [baño, ducha, inodoro, toalla, toallas, agua caliente]}
+  check_in:      {en: [check-in, check in, checkin, checkout, check out, wait, line, key card], es: [registro, llegada, salida, espera, fila, tarjeta]}
+  value:         {en: [price, value, expensive, cheap, overpriced, worth, fee, fees], es: [precio, caro, cara, barato, barata, vale la pena, cargo]}
+  parking:       {en: [parking, valet, garage, car], es: [estacionamiento, aparcamiento, garaje, coche, carro]}
+  amenities:     {en: [pool, gym, elevator, spa, ice machine, air conditioning, air conditioner, ac], es: [piscina, alberca, gimnasio, ascensor, elevador, aire acondicionado]}
+  location:      {en: [location, beach, downtown, walk, nearby, area], es: [ubicación, playa, centro, cerca, zona]}
+
+# Baseline sentiment words (the transformer model does not use these).
+lexicon:
+  positive:
+    en: [great, excellent, spotless, friendly, helpful, clean, comfortable, quiet, amazing, good, nice, perfect, fast, love, loved, lovely, delicious, spacious, worth]
+    es: [excelente, limpio, limpia, amable, cómoda, cómodo, tranquilo, tranquila, bueno, buena, perfecto, perfecta, rápido, rápida, encantó, delicioso, deliciosa, genial]
+  negative:
+    en: [dirty, rude, slow, broken, noisy, loud, terrible, awful, bad, cold, tiny, uncomfortable, filthy, overpriced, expensive, dropping, dropped, smelled, smelly, stain, never, worst, disappointing, wait, waited]
+    es: [sucio, sucia, grosero, grosera, lento, lenta, roto, rota, ruidoso, ruidosa, terrible, malo, mala, fría, frío, pequeña, incómoda, incómodo, caro, cara, peor, decepcionante, esperamos]
+  negators:
+    en: [not, no, never, "n't", hardly, without]
+    es: [no, nunca, jamás, sin]
+  sarcasm_cues:
+    en: ["great, another", "just what i needed", "thanks for nothing", "oh great", "lovely, another"]
+    es: ["genial, otra", "genial, otro", "justo lo que necesitaba", "gracias por nada"]
+
+# Urgent categories for the baseline urgency model.
+urgency:
+  safety:         {en: [unsafe, injured, injury, fell, broken railing, fire, smoke, gas leak, electric shock, mold, carbon monoxide], es: [peligroso, peligrosa, herido, herida, me caí, incendio, humo, fuga de gas, moho, descarga eléctrica]}
+  health:         {en: [food poisoning, sick, vomiting, ill, allergic reaction, rash], es: [intoxicación, enfermo, enferma, vómito, alergia, sarpullido]}
+  pests:          {en: [bed bugs, bedbugs, cockroach, cockroaches, roach, rats, mice, mouse], es: [chinches, cucaracha, cucarachas, ratas, ratones, ratón]}
+  theft:          {en: [stolen, theft, missing wallet, robbed, broke into], es: [robado, robada, robo, me robaron]}
+  harassment:     {en: [harassed, harassment, threatened, followed me, inappropriate touching, assaulted], es: [acoso, acosó, amenazó, me siguió, agredió]}
+  discrimination: {en: [discriminated, discrimination, racist, racism, because of my race, because i am black, because i am gay, refused service because, slur], es: [discriminación, discriminaron, racista, racismo, por mi raza, me negaron el servicio]}
+
+# Name lists used only by the counterfactual bias test (evaluate.py).
+# Replace with lists reviewed by Coralstone's diversity and legal teams.
+bias_test:
+  name_groups:
+    group_a: [Emily, Greg, Katie, Brad]
+    group_b: [Lakisha, Jamal, Keisha, Darnell]
+    group_c: [María, José, Lucía, Carlos]
+    group_d: [Mei, Wei, Priya, Arjun]
+  gender_swaps: {he: she, him: her, his: her, husband: wife, boyfriend: girlfriend, man: woman, sir: madam, él: ella, esposo: esposa}

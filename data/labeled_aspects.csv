@@ -1,0 +1,39 @@
+sentence,aspect,label,language
+The room was spotless but the Wi-Fi kept dropping.,cleanliness,positive,en
+The room was spotless but the Wi-Fi kept dropping.,wifi,negative,en
+The room was spotless but the Wi-Fi kept dropping.,staff,none,en
+Breakfast was cold and the coffee was terrible.,breakfast,negative,en
+Breakfast was cold and the coffee was terrible.,cleanliness,none,en
+<STAFF> at reception was rude.,staff,negative,en
+<STAFF> at reception was rude.,check_in,none,en
+We waited 40 minutes in line to check in.,check_in,negative,en
+The bed was comfortable but the hallway was noisy.,room_comfort,positive,en
+The bed was comfortable but the hallway was noisy.,noise,negative,en
+Parking was expensive.,parking,negative,en
+Parking was expensive.,value,none,en
+The price was too high for such a tiny room.,value,negative,en
+The price was too high for such a tiny room.,room_comfort,negative,en
+"Great, another cold shower.",bathroom,negative,en
+"Room was not dirty at all, very clean and quiet.",cleanliness,positive,en
+"Room was not dirty at all, very clean and quiet.",noise,positive,en
+The location near the beach is perfect.,location,positive,en
+The pool was nice.,amenities,positive,en
+The elevator was broken for two days.,amenities,negative,en
+My husband said the staff were helpful.,staff,positive,en
+He thought the breakfast was good.,breakfast,positive,en
+The gym is on the second floor.,amenities,neutral,en
+We checked in at noon.,check_in,neutral,en
+Our room faced the parking garage.,parking,neutral,en
+The shuttle was late.,staff,none,en
+La habitación estaba sucia y el baño olía mal.,cleanliness,negative,es
+La habitación estaba sucia y el baño olía mal.,bathroom,negative,es
+<STAFF> en la recepción fue muy amable.,staff,positive,es
+El desayuno estaba delicioso.,breakfast,positive,es
+El aire acondicionado estaba roto.,amenities,negative,es
+La habitación era muy ruidosa.,noise,negative,es
+"La ubicación es excelente, pero el wifi era muy lento.",location,positive,es
+"La ubicación es excelente, pero el wifi era muy lento.",wifi,negative,es
+El estacionamiento es caro.,parking,negative,es
+Mi esposo dijo que el personal fue amable.,staff,positive,es
+La piscina está en el tercer piso.,amenities,neutral,es
+El desayuno estaba delicioso.,wifi,none,es

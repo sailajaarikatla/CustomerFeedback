@@ -1,0 +1,35 @@
+feedback_id,source,hotel_id,team,received_at,star_rating,text
+FB-1001,review,H01,housekeeping,2026-12-14T10:05:00Z,4,The room was spotless but the Wi-Fi kept dropping every evening.
+FB-1002,survey,H01,front_desk,2026-12-14T12:30:00Z,5,Maria at the front desk was friendly and helpful. Check-in was fast.
+FB-1003,review,H01,food_service,2026-12-15T08:10:00Z,2,Breakfast was cold and the coffee was terrible. The pool was nice though.
+FB-1004,email,H02,maintenance,2026-12-15T09:45:00Z,1,The air conditioner in room 412 was broken for two nights and nobody came to fix it. You can reach me at jlee@example.com or 404-555-0198.
+FB-1005,review,H02,housekeeping,2026-12-15T16:20:00Z,1,I found bed bugs on the mattress and had bites all over my arms the next morning.
+FB-1006,social,H02,front_desk,2026-12-16T11:00:00Z,,"Great, another cold shower. Third morning in a row with no hot water."
+FB-1007,survey,H03,front_desk,2026-12-16T13:15:00Z,2,"My name is Angela Brooks, loyalty number 88234511. Kevin at reception was rude and we waited 40 minutes in line."
+FB-1008,review,H03,housekeeping,2026-12-16T18:40:00Z,3,The bed was comfortable but the walls are thin and the hallway was very noisy at night.
+FB-1009,call,H03,call_center,2026-12-17T09:00:00Z,,Caller said the staff refused service because of my race and the manager would not listen. Callback number 678-555-0143.
+FB-1010,review,H04,food_service,2026-12-17T10:30:00Z,5,Delicious breakfast and lovely staff. The location near the beach is perfect.
+FB-1011,review,H04,front_desk,2026-12-17T12:00:00Z,2,The airport shuttle never showed up and we paid for a taxi. The shuttle schedule online is wrong.
+FB-1012,survey,H04,front_desk,2026-12-17T14:10:00Z,2,We waited an hour for the shuttle at the airport and the driver never called.
+FB-1013,review,H05,front_desk,2026-12-18T08:20:00Z,1,Shuttle driver did not show up twice. Nobody at the desk knew the shuttle times.
+FB-1014,social,H05,,2026-12-18T09:30:00Z,2,Missed our flight because the hotel shuttle left early without us.
+FB-1015,review,H05,front_desk,2026-12-18T10:45:00Z,2,The shuttle van was dirty and the shuttle was late both days.
+FB-1016,review,H06,front_desk,2026-12-18T11:30:00Z,2,The shuttle to the cruise port was cancelled with no notice and the shuttle desk was closed.
+FB-1017,review,H06,housekeeping,2026-12-18T13:00:00Z,4,"Spacious room and clean bathroom, but parking was expensive."
+FB-1018,survey,H06,maintenance,2026-12-18T15:15:00Z,1,The balcony has a broken railing and my son almost fell. This is unsafe.
+FB-1019,review,H01,food_service,2026-12-19T07:50:00Z,1,Two of us got food poisoning after the dinner buffet and were vomiting all night.
+FB-1020,review,H01,housekeeping,2026-12-19T09:00:00Z,4,"Room was not dirty at all, very clean and quiet."
+FB-1021,review,H02,front_desk,2026-12-19T10:00:00Z,5,Dana went above and beyond to help us. Excellent service.
+FB-1022,survey,H02,front_desk,2026-12-19T11:20:00Z,3,The price was too high for such a tiny room.
+FB-1023,review,H03,housekeeping,2026-12-15T10:00:00Z,2,La habitación estaba sucia y el baño olía mal.
+FB-1024,survey,H03,front_desk,2026-12-16T09:00:00Z,5,Luis en la recepción fue muy amable y el desayuno estaba delicioso.
+FB-1025,review,H04,maintenance,2026-12-17T08:00:00Z,2,El aire acondicionado estaba roto y la habitación era muy ruidosa.
+FB-1026,email,H05,housekeeping,2026-12-18T12:00:00Z,1,Encontramos cucarachas en el baño de la habitación 305. Mi correo es ana.ruiz@example.com.
+FB-1027,review,H06,front_desk,2026-12-19T08:30:00Z,4,"La ubicación es excelente, pero el wifi era muy lento."
+FB-1028,call,H05,call_center,2026-12-19T13:00:00Z,,El huésped dice que el estacionamiento es caro y que esperamos mucho en la fila del registro.
+FB-0901,review,H01,housekeeping,2026-08-02T10:00:00Z,3,The towels were stained and the room smelled of smoke.
+FB-0902,survey,H02,food_service,2026-08-15T10:00:00Z,4,Good breakfast and friendly staff in the restaurant.
+FB-1029,review,H01,housekeeping,2026-12-14T10:07:00Z,4,"The room was spotless, but the Wi-Fi kept dropping every evening!"
+FB-1030,social,H03,,2026-12-16T20:00:00Z,,Click here for free followers http://spam.example http://spam2.example
+FB-1031,review,H04,,2026-12-17T20:00:00Z,,ok
+FB-1032,review,H06,front_desk,2026-12-19T14:00:00Z,3,The check-in was slow and the line was long. Pero el personal fue muy amable con nosotros.
